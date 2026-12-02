@@ -1,4 +1,4 @@
-package Week1Contest;
+package Week1.Week1Contest;
 
 import java.util.*;
 
