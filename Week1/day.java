@@ -14,7 +14,7 @@ y */
 
 import java.util.Scanner;
 
-class Problem1 {
+class day {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
