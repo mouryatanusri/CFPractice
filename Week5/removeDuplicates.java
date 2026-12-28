@@ -1,5 +1,8 @@
+package Week5;
+import java.util.*;
 class removeDuplicates {
-    ArrayList<Integer> removeDuplicates(int[] arr) {
+
+    ArrayList<Integer> removeDuplicate(int[] arr) {
         // code here
         int n = arr.length;
         int j = 0;
