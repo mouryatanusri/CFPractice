@@ -7,6 +7,6 @@ class CharacterArray {
         charArr = sc.next().toCharArray();
         System.out.println(charArr);
         System.out.print(charArr.length);
-        
+        sc.close();
     }
 }
